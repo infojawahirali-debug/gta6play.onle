@@ -1,0 +1,16 @@
+{
+  "name": "GTA VI Loading Screen & Intro",
+  "short_name": "GTA VI Tribute",
+  "start_url": "/",
+  "display": "fullscreen",
+  "background_color": "#272838",
+  "theme_color": "#272838",
+  "description": "Unofficial fan-made tribute to Grand Theft Auto VI: an animated loading screen, setup menu and intro video sequence. This is not the game and it is not playable. Not affiliated with Rockstar Games or Take-Two Interactive.",
+  "icons": [
+    {
+      "src": "/assets/img/app-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
+}

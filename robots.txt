@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://playgta6.onl/sitemap.xml
