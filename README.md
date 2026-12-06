@@ -1,26 +1,28 @@
-# GTA6Play — Browser Experience
+# GTA6Play
 
-An independent browser-based presentation inspired by Grand Theft Auto VI. The current published website includes a cinematic loading scene, a setup-style interface, artwork and pre-produced intro/opening video sequences.
+GTA6Play is an independent Grand Theft Auto VI information and fan-resource website maintained by Muhammad Ahsan.
 
-## Current technical scope
+## What the website covers
 
-The browser loads the site's own image, font and video assets. The current repository does **not** contain a GTA VI WebAssembly game-engine module or game-data package, so this release should not be described as a playable GTA VI WASM port or a cloud-gaming service. WebAssembly and cloud gaming are different technologies: WebAssembly runs compiled code in the visitor's browser, while cloud gaming streams a remote session.
+- Official GTA VI release status, platform availability and links to Rockstar Games sources.
+- Explanations of browser gaming, WebAssembly and cloud gaming terminology.
+- Frequently asked questions and sixteen language landing pages.
+- A directory of related projects and the developer portfolio.
 
-## Website
+## Official game information
 
-- Pages project: https://gta6play-onl.pages.dev/
+As of 6 December 2026, Rockstar Games lists Grand Theft Auto VI as released on 19 November 2026 for PlayStation 5 and Xbox Series X|S. Always consult Rockstar's official website and support centre for current details.
+
+The site does not claim to provide the official game, a licensed browser game, an authorised download or an official GTA VI WebAssembly port.
+
+## Project
+
+- Website: https://gta6play-onl.pages.dev/
 - Repository: https://github.com/developwithAhsan/gta6play.onl
-- Production branch: `main`
-- Language versions: English, Urdu, Arabic, Russian, Japanese, Korean, French, German, Italian, Turkish, Indonesian, Bengali, Hindi, Simplified Chinese, Spanish and Brazilian Portuguese.
+- Maintainer: Muhammad Ahsan
+- Portfolio: https://muhammad-ahsan.pages.dev/
+- GitHub: https://github.com/developwithAhsan
 
-## Credits and trademarks
+## Trademarks
 
-Maintained by Muhammad Ahsan. Grand Theft Auto, GTA, related names, logos, characters and other game materials are the property of their respective owners. This independent fan project is not affiliated with, sponsored by or endorsed by Rockstar Games or Take-Two Interactive.
-
-## Note for future WASM integration
-
-Only update the site's gameplay claims after the actual WebAssembly runtime, required game data, browser controls and end-to-end gameplay flow have been connected and tested in this repository.
-
-## License
-
-No open-source license is granted unless a separate `LICENSE` file states otherwise. Third-party assets remain subject to their owners' rights and applicable permissions.
+Grand Theft Auto, GTA, related names, characters and marks belong to their respective owners. This independent website is not affiliated with, sponsored by or endorsed by Rockstar Games or Take-Two Interactive.
