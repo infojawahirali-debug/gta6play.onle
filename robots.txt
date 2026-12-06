@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://gta6play-onl.pages.dev/sitemap.xml
+Sitemap: https://gta6play.onl/sitemap.xml

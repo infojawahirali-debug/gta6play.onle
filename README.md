@@ -17,7 +17,7 @@ The site does not claim to provide the official game, a licensed browser game, a
 
 ## Project
 
-- Website: https://gta6play-onl.pages.dev/
+- Website: https://gta6play.onl/
 - Repository: https://github.com/developwithAhsan/gta6play.onl
 - Maintainer: Muhammad Ahsan
 - Portfolio: https://muhammad-ahsan.pages.dev/
