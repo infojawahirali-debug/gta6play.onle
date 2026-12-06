@@ -1,13 +1,12 @@
 # GTA6Play
 
-GTA6Play is an independent Grand Theft Auto VI information and fan-resource website maintained by Muhammad Ahsan.
+GTA6Play is an independent Grand Theft Auto VI information and fan-resource website maintained by Ibrahim Ahmed.
 
 ## What the website covers
 
 - Official GTA VI release status, platform availability and links to Rockstar Games sources.
 - Explanations of browser gaming, WebAssembly and cloud gaming terminology.
 - Frequently asked questions and sixteen language landing pages.
-- A directory of related projects and the developer portfolio.
 
 ## Official game information
 
@@ -18,10 +17,8 @@ The site does not claim to provide the official game, a licensed browser game, a
 ## Project
 
 - Website: https://gta6play.onl/
-- Repository: https://github.com/developwithAhsan/gta6play.onl
-- Maintainer: Muhammad Ahsan
-- Portfolio: https://muhammad-ahsan.pages.dev/
-- GitHub: https://github.com/developwithAhsan
+- Repository: https://github.com/infojawahirali-debug/gta6play.onle
+- Maintainer: Ibrahim Ahmed
 
 ## Trademarks
 
