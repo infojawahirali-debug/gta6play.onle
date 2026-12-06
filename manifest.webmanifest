@@ -1,11 +1,11 @@
 {
-  "name": "GTA VI Loading Screen & Intro",
-  "short_name": "GTA VI Tribute",
+  "name": "Play GTA 6 in Your Browser: GTA 6 - Play Online",
+  "short_name": "GTA 6 Browser",
   "start_url": "/",
   "display": "fullscreen",
-  "background_color": "#272838",
-  "theme_color": "#272838",
-  "description": "Unofficial fan-made tribute to Grand Theft Auto VI: an animated loading screen, setup menu and intro video sequence. This is not the game and it is not playable. Not affiliated with Rockstar Games or Take-Two Interactive.",
+  "background_color": "#171323",
+  "theme_color": "#171323",
+  "description": "An independent GTA VI-inspired browser presentation with a loading screen, setup interface and pre-produced video sequences. The current release does not include the official game or a GTA VI WebAssembly game engine.",
   "icons": [
     {
       "src": "/assets/img/app-icon-192.png",

@@ -1,39 +1,26 @@
-# GTSX — Browser Web Edition
+# GTA6Play — Browser Experience
 
-A professional, browser-based web port of **GTSX**, built to run directly in a modern web browser.
+An independent browser-based presentation inspired by Grand Theft Auto VI. The current published website includes a cinematic loading scene, a setup-style interface, artwork and pre-produced intro/opening video sequences.
 
-## Overview
+## Current technical scope
 
-GTSX Web Edition brings the game experience to the browser through **WebAssembly (WASM)** and web technologies. It is a real browser-side application — **not a cloud-gaming service**. Gameplay is not delivered as a remotely streamed video session; the browser runs the WebAssembly-powered project locally on the user's device.
+The browser loads the site's own image, font and video assets. The current repository does **not** contain a GTA VI WebAssembly game-engine module or game-data package, so this release should not be described as a playable GTA VI WASM port or a cloud-gaming service. WebAssembly and cloud gaming are different technologies: WebAssembly runs compiled code in the visitor's browser, while cloud gaming streams a remote session.
 
-The web build is deployed as a working browser experience. Open [playgta6.onl](https://playgta6.onl) in a supported browser to access the project.
+## Website
 
-## Key Points
+- Pages project: https://gta6play-onl.pages.dev/
+- Repository: https://github.com/developwithAhsan/gta6play.onl
+- Production branch: `main`
+- Language versions: English, Urdu, Arabic, Russian, Japanese, Korean, French, German, Italian, Turkish, Indonesian, Bengali, Hindi, Simplified Chinese, Spanish and Brazilian Portuguese.
 
-- **WebAssembly-powered:** built around a genuine WASM browser runtime.
-- **Not cloud gaming:** no remote gameplay video stream is used as the core delivery method.
-- **Browser-based:** designed to run directly in a modern web browser.
-- **Web edition:** a web-focused port and presentation of the GTSX experience.
+## Credits and trademarks
 
-## Project
+Maintained by Muhammad Ahsan. Grand Theft Auto, GTA, related names, logos, characters and other game materials are the property of their respective owners. This independent fan project is not affiliated with, sponsored by or endorsed by Rockstar Games or Take-Two Interactive.
 
-- **Repository:** [developwithAhsan/playgta6.onl](https://github.com/developwithAhsan/playgta6.onl)
-- **Website:** [playgta6.onl](https://playgta6.onl)
+## Note for future WASM integration
 
-## Credits
-
-**Created and maintained by [Ahsan (@developwithAhsan)](https://github.com/developwithAhsan).**
-
-Please retain this credit when referencing or sharing this project.
-
-## Disclaimer
-
-GTSX and any related game names, trademarks, characters, artwork, audio, and other original game assets belong to their respective owners. This repository is an independent web-port project and is not affiliated with, endorsed by, or sponsored by the original rights holders.
+Only update the site's gameplay claims after the actual WebAssembly runtime, required game data, browser controls and end-to-end gameplay flow have been connected and tested in this repository.
 
 ## License
 
-No open-source license has been granted for this repository unless a separate LICENSE file explicitly says otherwise. All rights to the original game and third-party assets remain with their respective owners. Do not assume that code, game data, or media assets may be redistributed, reused, or commercially exploited without the relevant permissions.
-
----
-
-Made with care by **Ahsan**.
+No open-source license is granted unless a separate `LICENSE` file states otherwise. Third-party assets remain subject to their owners' rights and applicable permissions.

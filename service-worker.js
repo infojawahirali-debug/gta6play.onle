@@ -1,5 +1,5 @@
 "use strict";
-const CACHE_NAME="playgta6-assets-20261203-v4";
+const CACHE_NAME="playgta6-assets-20261206-v5";
 const ASSET_ROOT="/assets/";
 const ROOT_ASSETS=new Set(["/favicon.ico","/manifest.webmanifest"]);
 const KNOWN_SIZES={
