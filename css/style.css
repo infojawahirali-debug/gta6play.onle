@@ -200,3 +200,42 @@ img,video{-webkit-user-drag:none;user-drag:none}
 /* Improve mobile tap-target sizing without changing the visual theme. */
 .fs{min-width:44px;min-height:44px}
 #start,.play{min-height:44px}
+
+
+/* Lower-page redesign only. The GTA VI loading screen and media layout above remain untouched. */
+.seo-content{margin-top:100vh;padding:clamp(34px,6vw,82px) clamp(16px,4vw,28px);background:radial-gradient(ellipse at 12% 0%,rgba(255,102,174,.18),transparent 42%),linear-gradient(145deg,#171522 0%,#24172a 48%,#171a2a 100%);color:#fff}
+.seo-inner{width:min(1000px,100%);margin:0 auto}
+.seo-hero{padding:clamp(22px,4vw,42px);border:1px solid rgba(255,159,205,.25);border-radius:24px;background:linear-gradient(135deg,rgba(255,92,164,.16),rgba(119,92,160,.13));box-shadow:0 20px 60px rgba(0,0,0,.22)}
+.seo-eyebrow{color:#ff9acb;font-size:11px;font-weight:800;letter-spacing:.19em;text-transform:uppercase}
+.seo-inner h2{margin:10px 0 14px;color:#fff;font-size:clamp(25px,4.2vw,38px);line-height:1.16;letter-spacing:-.025em}
+.seo-inner h3{color:#fff;font-size:18px;margin:24px 0 10px}
+.seo-inner p{color:#e8e2ed;font-size:15px;line-height:1.85}
+.seo-inner a{color:#ffc0df;text-decoration-thickness:1px;text-underline-offset:4px}
+.seo-inner a:hover{color:#fff}
+.seo-lead{font-size:clamp(15px,2vw,18px)!important;max-width:850px}
+.seo-hero-tags{display:flex;flex-wrap:wrap;gap:9px;margin-top:22px}
+.seo-hero-tags span{padding:8px 12px;border:1px solid rgba(255,170,211,.24);border-radius:999px;background:rgba(255,105,175,.11);color:#ffd8e9;font-size:12px;font-weight:700}
+.seo-facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:20px 0 34px}
+.seo-facts article,.seo-feature-grid article{padding:20px;border:1px solid rgba(255,174,211,.18);border-radius:18px;background:linear-gradient(145deg,rgba(255,255,255,.07),rgba(255,110,177,.06))}
+.seo-fact-label{display:block;color:#ff9acb;font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase}
+.seo-facts strong{display:block;margin:9px 0 4px;color:#fff;font-size:18px}
+.seo-facts p,.seo-feature-grid p{margin:5px 0 0;font-size:13px;line-height:1.65;color:#d7ccdc}
+.seo-section{margin:28px 0;padding:clamp(20px,3.5vw,32px);border:1px solid rgba(255,255,255,.09);border-radius:20px;background:rgba(12,13,25,.48)}
+.seo-section h2{font-size:clamp(23px,3.5vw,31px)}
+.seo-feature-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:20px}
+.seo-feature-grid h3{margin:0 0 8px;color:#ffd0e6;font-size:16px}
+.seo-link-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:18px 0}
+.seo-link-grid a{display:flex;flex-direction:column;gap:5px;padding:16px 18px;border:1px solid rgba(255,164,205,.2);border-radius:14px;background:rgba(255,111,177,.08);text-decoration:none}
+.seo-link-grid a strong{color:#fff}.seo-link-grid a span{color:#d9c8d9;font-size:13px}
+.seo-faq{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:18px}
+.seo-faq details{padding:17px 18px;border:1px solid rgba(255,160,204,.2);border-radius:15px;background:linear-gradient(145deg,rgba(255,255,255,.065),rgba(255,93,169,.07))}
+.seo-faq summary{color:#fff;font-size:14px;font-weight:750;line-height:1.5;cursor:pointer}
+.seo-faq details[open]{border-color:rgba(255,160,204,.5);background:rgba(255,93,169,.12)}
+.seo-faq details p{margin:12px 0 0;font-size:14px}
+.seo-language-panel{margin:32px 0;padding:clamp(22px,4vw,38px);border:1px solid rgba(255,149,199,.32);border-radius:22px;background:linear-gradient(120deg,rgba(255,92,164,.16),rgba(114,91,164,.15))}
+.seo-language-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.seo-language-links a{display:inline-flex;align-items:center;justify-content:center;padding:10px 14px;border:1px solid rgba(255,177,214,.28);border-radius:999px;background:rgba(10,10,20,.4);color:#ffe1ef;text-decoration:none;font-size:13px;font-weight:700}
+.seo-language-links a:hover{background:rgba(255,105,175,.22);border-color:#ff9acb}
+.seo-policy-links{margin-top:24px}
+.seo-disclaimer{color:#c9bfd0!important;font-size:12px!important}
+@media(max-width:700px){.seo-facts,.seo-feature-grid{grid-template-columns:1fr}.seo-faq{grid-template-columns:1fr}.seo-link-grid{grid-template-columns:1fr}.seo-section{padding:20px 17px}.seo-hero{border-radius:18px}}
