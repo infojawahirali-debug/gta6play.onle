@@ -16,7 +16,7 @@ The site does not claim to provide the official game, a licensed browser game, a
 
 ## Project
 
-- Website: https://gta6play.onl/
+- Website: https://playgtavi.onl/
 - Repository: https://github.com/infojawahirali-debug/gta6play.onle
 - Maintainer: Ibrahim Ahmed
 
