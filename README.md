@@ -2,11 +2,21 @@
 
 GTA6Play is an independent Grand Theft Auto VI information and fan-resource website maintained by Ibrahim Ahmed.
 
+**Visit the website:** [GTA6Play — GTA VI fan resources and guides](https://playgtavi.onl/)
+
 ## What the website covers
 
 - Official GTA VI release status, platform availability and links to Rockstar Games sources.
 - Explanations of browser gaming, WebAssembly and cloud gaming terminology.
 - Frequently asked questions and sixteen language landing pages.
+
+## Guides and resources
+
+- [GTA 6 blog](https://playgtavi.onl/blog/) — news and practical guides.
+- [GTA VI Leonida map guide](https://playgtavi.onl/blog/gta-vi-leonida-regions-guide/) — six regions and official artwork references.
+- [Browser loading and device guide](https://playgtavi.onl/blog/gta-6-browser-loading-guide/) — PC, mobile and Chromebook troubleshooting.
+- [GTA VI news and platform guide](https://playgtavi.onl/blog/gta-vi-guide-leonida-map-characters-how-to-play/) — release information, online rumors and streaming options.
+- [Urdu resources](https://playgtavi.onl/ur/) — localized information.
 
 ## Official game information
 
