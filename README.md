@@ -1,35 +1,20 @@
-# GTA6Play
+# GTA6Play — Independent GTA VI fan blog
 
-GTA6Play is an independent Grand Theft Auto VI information and fan-resource website maintained by Ibrahim Ahmed.
+Maintained by Ibrahim Ahmed. Live site: [playgtavi.onl](https://playgtavi.onl/).
 
-**Visit the website:** [GTA6Play — GTA VI fan resources and guides](https://playgtavi.onl/)
+## Explore
+- [Guides](https://playgtavi.onl/guides/)
+- [Leonida map](https://playgtavi.onl/map/)
+- [Characters](https://playgtavi.onl/characters/)
+- [Cheats](https://playgtavi.onl/cheats/)
+- [News](https://playgtavi.onl/news/)
+- [Pakistan prices and buying](https://playgtavi.onl/pakistan/)
+- [All articles](https://playgtavi.onl/blog/)
 
-## What the website covers
+## Editorial workflow
+Static HTML, shared CSS at /css/fan-blog.css, optional local search at /js/blog-search.js. New articles use /blog/{slug}/index.html. Add each published post to its category, the archive, sitemap.xml and feed.xml. Keep Article, BreadcrumbList and visible FAQ structured data aligned with content. Date changes only when content is updated. Use owned screenshots or original editorial graphics, and verify source claims and region-specific prices. No fake download buttons.
 
-- Official GTA VI release status, platform availability and links to Rockstar Games sources.
-- Explanations of browser gaming, WebAssembly and cloud gaming terminology.
-- Frequently asked questions and sixteen language landing pages.
+## Migration
+English fan blog launched December 13, 2026. Previous loading experience is preserved on branch backup-before-fan-blog-2026-12-13. Former language landing pages redirect to the English homepage; all six original article URLs remain live. Ad delivery is paused; GA4 and Bing verification require the site owner's actual IDs/access. Existing Google verification file is preserved.
 
-## Guides and resources
-
-- [GTA 6 blog](https://playgtavi.onl/blog/) — news and practical guides.
-- [GTA VI Leonida map guide](https://playgtavi.onl/blog/gta-vi-leonida-regions-guide/) — six regions and official artwork references.
-- [Browser loading and device guide](https://playgtavi.onl/blog/gta-6-browser-loading-guide/) — PC, mobile and Chromebook troubleshooting.
-- [GTA VI news and platform guide](https://playgtavi.onl/blog/gta-vi-guide-leonida-map-characters-how-to-play/) — release information, online rumors and streaming options.
-- [Urdu resources](https://playgtavi.onl/ur/) — localized information.
-
-## Official game information
-
-As of 6 December 2026, Rockstar Games lists Grand Theft Auto VI as released on 19 November 2026 for PlayStation 5 and Xbox Series X|S. Always consult Rockstar's official website and support centre for current details.
-
-The site does not claim to provide the official game, a licensed browser game, an authorised download or an official GTA VI WebAssembly port.
-
-## Project
-
-- Website: https://playgtavi.onl/
-- Repository: https://github.com/infojawahirali-debug/gta6play.onle
-- Maintainer: Ibrahim Ahmed
-
-## Trademarks
-
-Grand Theft Auto, GTA, related names, characters and marks belong to their respective owners. This independent website is not affiliated with, sponsored by or endorsed by Rockstar Games or Take-Two Interactive.
+Independent publication, not affiliated with Rockstar Games or Take-Two. All third-party trademarks remain their owners' property.

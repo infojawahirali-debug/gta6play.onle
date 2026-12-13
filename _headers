@@ -4,12 +4,17 @@
   Permissions-Policy: camera=(), microphone=(), geolocation=()
   X-Frame-Options: DENY
 
-/assets/video/*
-  Cache-Control: public, max-age=86400, no-transform
-  Accept-Ranges: bytes
+/css/*
+  Cache-Control: public, max-age=3600
+
+/js/*
+  Cache-Control: public, max-age=3600
+
+/service-worker.js
+  Cache-Control: no-store
+
+/sw.js
+  Cache-Control: no-store
 
 /assets/img/*
-  Cache-Control: public, max-age=604800, no-transform
-
-/assets/fonts/*
   Cache-Control: public, max-age=604800, no-transform
